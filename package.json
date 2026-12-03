@@ -1,0 +1,22 @@
+{
+  "name": "dp-events",
+  "version": "1.4.2",
+  "private": true,
+  "scripts": {
+    "build": "wp-scripts build blocks/registration/index.js blocks/registration/view.js blocks/multivenue/multivenue-index.js blocks/multivenue/multivenue-view.js blocks/events-list/events-list-index.js --output-path=build",
+    "start": "wp-scripts start blocks/registration/index.js blocks/registration/view.js blocks/multivenue/multivenue-index.js blocks/multivenue/multivenue-view.js blocks/events-list/events-list-index.js --output-path=build",
+    "test:setup": "bash bin/install-wp-tests.sh",
+    "test:unit": "bash bin/run-tests.sh unit",
+    "test:integration": "bash bin/run-tests.sh integration",
+    "test": "npm run test:unit && npm run test:integration",
+    "phpstan": "bash -c '\"$(bash bin/dp-php.sh)\" vendor/bin/phpstan analyse --memory-limit=1G'",
+    "env": "wp-env",
+    "env:start": "NODE_OPTIONS=\"--dns-result-order=ipv4first --no-network-family-autoselection\" wp-env start",
+    "env:stop": "wp-env stop",
+    "plugin:zip": "bash bin/build-release.sh"
+  },
+  "devDependencies": {
+    "@wordpress/env": "^10.0.0",
+    "@wordpress/scripts": "^27.0.0"
+  }
+}

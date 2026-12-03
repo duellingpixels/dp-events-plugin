@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "dp-events/registration",
+  "title": "Event Registration",
+  "category": "widgets",
+  "icon": "calendar-alt",
+  "description": "A registration form for a DP Event.",
+  "textdomain": "dp-events",
+  "attributes": {
+    "eventId": { "type": "number", "default": 0 },
+    "showTitle": { "type": "boolean", "default": true },
+    "showSessions": { "type": "boolean", "default": true },
+    "showDescription": { "type": "boolean", "default": false },
+    "showImage": { "type": "boolean", "default": false },
+    "showSpots": { "type": "boolean", "default": true },
+    "buttonStyle": { "type": "string", "default": "primary" },
+    "confirmationUrl": { "type": "string", "default": "" }
+  },
+  "supports": { "html": false },
+  "editorScript": "file:../../build/index.js",
+  "viewScript": "file:../../build/view.js",
+  "viewStyle": "file:../../build/style-view.css",
+  "render": "file:./render.php"
+}

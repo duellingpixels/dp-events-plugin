@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "dp-events/events-list",
+  "title": "Events List",
+  "category": "widgets",
+  "icon": "calendar-alt",
+  "description": "Lists events (upcoming or past) as cards, including multi-venue events.",
+  "textdomain": "dp-events",
+  "attributes": {
+    "scope": { "type": "string", "default": "upcoming" },
+    "count": { "type": "number", "default": 3 },
+    "columns": { "type": "number", "default": 3 },
+    "showFeaturedImage": { "type": "boolean", "default": true },
+    "showLocation": { "type": "boolean", "default": true }
+  },
+  "supports": { "html": false },
+  "editorScript": "file:../../build/events-list-index.js",
+  "style": "file:../../build/style-events-list-index.css",
+  "render": "file:./render.php"
+}

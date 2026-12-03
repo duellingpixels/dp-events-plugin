@@ -1,0 +1,192 @@
+/* ── Sections ────────────────────────────────────────────────────────────── */
+
+.dp-event-form .dp-event-section {
+	margin: 0;
+	padding: 20px 0;
+	border-bottom: 1px solid #e0e0e0;
+}
+
+.dp-event-form .dp-event-section:last-child {
+	border-bottom: 0;
+}
+
+.dp-event-form h3 {
+	margin: 0 0 14px;
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: .06em;
+	color: #646970;
+}
+
+/* ── Field ───────────────────────────────────────────────────────────────── */
+
+.dp-field {
+	margin-bottom: 14px;
+	max-width: 520px;
+}
+
+.dp-field:last-child {
+	margin-bottom: 0;
+}
+
+.dp-field > label {
+	display: block;
+	font-weight: 600;
+	font-size: 13px;
+	margin-bottom: 5px;
+	color: #1d2327;
+}
+
+.dp-field input[type="text"],
+.dp-field input[type="url"],
+.dp-field input[type="email"],
+.dp-field input[type="number"],
+.dp-field select,
+.dp-field textarea {
+	display: block;
+	width: 100%;
+	max-width: 520px;
+}
+
+.dp-field .description {
+	margin: 4px 0 0;
+	font-size: 12px;
+}
+
+/* Narrow number fields */
+.dp-field--narrow {
+	max-width: 150px;
+}
+
+.dp-field--narrow input[type="number"] {
+	max-width: 150px;
+}
+
+/* Checkbox / radio field */
+.dp-field--check {
+	max-width: none;
+	margin-bottom: 10px;
+}
+
+.dp-field--check > label {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 400;
+	cursor: pointer;
+}
+
+/* ── Side-by-side field row ──────────────────────────────────────────────── */
+
+.dp-field-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	align-items: flex-start;
+}
+
+.dp-field-row .dp-field {
+	margin-bottom: 0;
+}
+
+/* ── Column label headers ────────────────────────────────────────────────── */
+
+.dp-col-labels {
+	display: grid;
+	gap: 8px;
+	margin-bottom: 5px;
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: .05em;
+	color: #646970;
+}
+
+.dp-col-labels--session {
+	grid-template-columns: 190px 190px 1fr;
+	max-width: 660px;
+}
+
+.dp-col-labels--question {
+	grid-template-columns: 2fr 110px 1fr 80px;
+	max-width: 780px;
+}
+
+/* ── Sessions ────────────────────────────────────────────────────────────── */
+
+.dp-session-row {
+	display: grid;
+	grid-template-columns: 190px 190px 1fr;
+	max-width: 660px;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.dp-session-row input {
+	width: 100%;
+}
+
+/* ── Questions ───────────────────────────────────────────────────────────── */
+
+.dp-question-row {
+	display: grid;
+	grid-template-columns: 2fr 110px 1fr 80px;
+	max-width: 780px;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.dp-question-row input[type="text"],
+.dp-question-row select {
+	width: 100%;
+	min-width: 0;
+}
+
+.dp-question-row .dp-field--check {
+	margin-bottom: 0;
+}
+
+/* ── Locations hub ───────────────────────────────────────────────────────── */
+
+.dp-locations-list {
+	margin: 0 0 14px;
+	padding: 0;
+	list-style: none;
+}
+
+.dp-locations-list li {
+	padding: 7px 0;
+	border-bottom: 1px solid #f0f0f0;
+	font-size: 13px;
+}
+
+.dp-locations-list li:last-child {
+	border-bottom: 0;
+}
+
+.dp-location-add {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	max-width: 520px;
+}
+
+.dp-location-add input[type="text"] {
+	flex: 1;
+}
+
+/* ── Email content subheads ──────────────────────────────────────────────── */
+
+.dp-email-subhead {
+	margin: 20px 0 6px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.dp-email-subhead:first-of-type {
+	margin-top: 14px;
+}

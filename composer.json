@@ -1,0 +1,34 @@
+{
+  "name": "duellingpixels/dp-events-plugin",
+  "description": "Event registration with Gutenberg block, calendar invites and dp-email-newsletter integration.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6",
+    "brain/monkey": "^2.6",
+    "yoast/phpunit-polyfills": "^2.0",
+    "phpstan/phpstan": "^1.11",
+    "szepeviktor/phpstan-wordpress": "^1.3"
+  },
+  "autoload": {
+    "psr-4": { "DpEvents\\": "src/" }
+  },
+  "autoload-dev": {
+    "psr-4": { "DpEvents\\Tests\\": "tests/" }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "test:unit": "phpunit --testsuite unit",
+    "test:integration": "phpunit --testsuite integration",
+    "phpstan": "phpstan analyse --memory-limit=1G"
+  },
+  "config": {
+    "platform": { "php": "8.2" },
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  }
+}

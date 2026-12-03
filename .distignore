@@ -1,0 +1,27 @@
+# Files and directories excluded from the production plugin zip.
+# (rsync --exclude-from patterns; matched against paths under the plugin root.)
+
+.git
+.gitignore
+.distignore
+.DS_Store
+node_modules
+vendor
+tests
+docs
+bin
+dist
+.wp-env.json
+phpstan.neon.dist
+phpstan.neon
+phpunit.xml.dist
+phpunit.xml
+.phpunit.result.cache
+.phpunit.cache
+.test-baseline.out
+composer.json
+composer.lock
+package.json
+package-lock.json
+*.bak
+*.map

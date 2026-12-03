@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "dp-events/multivenue-registration",
+  "title": "Multi-Venue Event Registration",
+  "category": "widgets",
+  "icon": "location-alt",
+  "description": "Registration for a synced multi-venue event: pick a location and register.",
+  "textdomain": "dp-events",
+  "attributes": {
+    "parentId": { "type": "number", "default": 0 },
+    "showTitle": { "type": "boolean", "default": true },
+    "showDescription": { "type": "boolean", "default": false },
+    "showImage": { "type": "boolean", "default": false },
+    "showSpots": { "type": "boolean", "default": false },
+    "showLocationDetail": { "type": "boolean", "default": true },
+    "buttonStyle": { "type": "string", "default": "primary" },
+    "confirmationUrl": { "type": "string", "default": "" }
+  },
+  "supports": { "html": false },
+  "editorScript": "file:../../build/multivenue-index.js",
+  "viewScript": "file:../../build/multivenue-view.js",
+  "viewStyle": "file:../../build/style-multivenue-view.css",
+  "render": "file:./render.php"
+}

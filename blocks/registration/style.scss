@@ -1,0 +1,123 @@
+.dp-events-registration {
+	max-width: 32rem;
+
+	// NOTE: view.js toggles .dp-events-form / .dp-events-result via the `hidden`
+	// attribute. Do NOT set `display` on those elements here, or `hidden` stops
+	// working (the form would show on closed/submitted states).
+
+	.dp-events-status {
+		margin: 0 0 1rem;
+		font-weight: 600;
+	}
+
+	.dp-events-name-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem;
+
+		> p {
+			flex: 1 1 12rem;
+		}
+	}
+
+	.dp-events-form {
+		p {
+			margin: 0 0 1rem;
+		}
+
+		label {
+			display: block;
+			margin-bottom: 0.35rem;
+			font-weight: 600;
+			font-size: 0.95em;
+		}
+
+		input[type="text"],
+		input[type="email"],
+		select,
+		textarea {
+			display: block;
+			width: 100%;
+			box-sizing: border-box;
+			padding: 0.55rem 0.7rem;
+			border: 1px solid #c3c4c7;
+			border-radius: 6px;
+			background: #fff;
+			font: inherit;
+
+			&:focus {
+				border-color: #2563eb;
+				outline: 2px solid transparent;
+				box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+			}
+		}
+
+		textarea {
+			min-height: 5rem;
+			resize: vertical;
+		}
+
+		// Newsletter opt-in: keep the checkbox inline with its label text.
+		input[type="checkbox"] {
+			display: inline-block;
+			width: auto;
+			margin-right: 0.5rem;
+		}
+
+		// Where supported, render the checkbox row as a single inline, non-bold line.
+		p label:has(input[type="checkbox"]) {
+			display: flex;
+			align-items: center;
+			margin-bottom: 0;
+			font-weight: 400;
+		}
+	}
+
+	// Submit button renders as a native Gutenberg button (.wp-block-button__link
+	// .wp-element-button) so it inherits the active theme's button styling, with the
+	// Primary/Secondary block option mapping to is-style-fill / is-style-outline.
+	// Keep only a disabled affordance; do NOT paint the button (that would override the theme).
+	.wp-block-button__link:disabled {
+		opacity: 0.6;
+		cursor: default;
+	}
+
+	.dp-events-result {
+		margin-top: 1rem;
+		padding: 0.75rem 1rem;
+		border: 1px solid #c7d2fe;
+		border-radius: 6px;
+		background: #eef2ff;
+		font-weight: 600;
+	}
+
+	.dp-events-image {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		margin: 0 0 1rem;
+		border-radius: 6px;
+	}
+
+	.dp-events-title {
+		margin: 0 0 0.5rem;
+	}
+
+	.dp-events-description {
+		margin: 0 0 1rem;
+	}
+
+	.dp-events-sessions {
+		margin: 0 0 1rem;
+		padding: 0;
+		list-style: none;
+	}
+
+	.dp-events-session {
+		margin: 0 0 0.25rem;
+	}
+
+	.dp-events-session-location {
+		color: #555;
+	}
+}

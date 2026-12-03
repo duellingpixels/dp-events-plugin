@@ -1,0 +1,639 @@
+# Copyright (C) 2026 Duelling Pixels
+# This file is distributed under the same license as the DP Events plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: DP Events 1.4.2\n"
+"Report-Msgid-Bugs-To: https://github.com/duellingpixels/dp-events-plugin/issues\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-06-05T02:40:03+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dp-events\n"
+
+#. Plugin Name of the plugin
+#: dp-events.php
+#: src/Privacy/PersonalData.php:29
+#: src/Privacy/PersonalData.php:43
+msgid "DP Events"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: dp-events.php
+msgid "https://github.com/duellingpixels/dp-events-plugin"
+msgstr ""
+
+#. Description of the plugin
+#: dp-events.php
+msgid "Create multi-session events, take registrations through a block, manage registrations, and send confirmation emails with calendar invites. Works with the optional DP Email Newsletter plugin."
+msgstr ""
+
+#. Author of the plugin
+#: dp-events.php
+msgid "Duelling Pixels"
+msgstr ""
+
+#: blocks/multivenue/render.php:15
+msgid "No multi-venue event selected."
+msgstr ""
+
+#: blocks/multivenue/render.php:58
+msgid "No locations are available yet."
+msgstr ""
+
+#: blocks/multivenue/render.php:61
+msgid "Choose your location"
+msgstr ""
+
+#: blocks/multivenue/render.php:70
+msgid "Virtual"
+msgstr ""
+
+#: blocks/multivenue/render.php:111
+#: blocks/registration/render.php:105
+msgid "First name"
+msgstr ""
+
+#: blocks/multivenue/render.php:113
+#: blocks/registration/render.php:111
+msgid "Last name"
+msgstr ""
+
+#: blocks/multivenue/render.php:116
+#: blocks/registration/render.php:118
+#: src/Admin/RegistrationsTable.php:34
+#: src/Privacy/PersonalData.php:67
+#: templates/admin/event-details.php:205
+msgid "Email"
+msgstr ""
+
+#: blocks/multivenue/render.php:141
+#: blocks/registration/render.php:144
+msgid "Subscribe to our newsletter"
+msgstr ""
+
+#: blocks/multivenue/render.php:146
+#: blocks/registration/render.php:153
+msgid "Register"
+msgstr ""
+
+#: blocks/registration/render.php:92
+msgid "Registration is closed."
+msgstr ""
+
+#: blocks/registration/render.php:94
+msgid "This event is full — join the waitlist below."
+msgstr ""
+
+#: blocks/registration/render.php:96
+#, php-format
+msgid "%d spots left."
+msgstr ""
+
+#: src/Admin/DeletionGuard.php:61
+msgid "This event has active registrations (or child locations that do) and cannot be deleted. Cancel or export them first."
+msgstr ""
+
+#: src/Admin/DeletionGuard.php:62
+msgid "Deletion blocked"
+msgstr ""
+
+#: src/Admin/EventListColumn.php:27
+#: templates/admin/event-details.php:30
+msgid "Multi-venue"
+msgstr ""
+
+#. translators: %d: number of child locations
+#: src/Admin/EventListColumn.php:40
+#, php-format
+msgid "Multi-venue parent · %d location"
+msgid_plural "Multi-venue parent · %d locations"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/EventListColumn.php:49
+msgid "Orphaned location"
+msgstr ""
+
+#: src/Admin/EventListColumn.php:54
+msgid "Child of"
+msgstr ""
+
+#: src/Admin/EventMetaBoxes.php:27
+msgid "Event Details"
+msgstr ""
+
+#: src/Admin/LocationsHub.php:27
+msgid "New location"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:32
+#: src/Admin/RegistrationsPage.php:33
+msgid "Registrations"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:100
+msgid "Event Registrations"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:115
+#: src/Admin/RegistrationsPage.php:124
+#, php-format
+msgid "Confirmed: %1$d / %2$s · Waitlist: %3$d"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:135
+msgid "Export CSV"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:147
+msgid "All locations"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:155
+msgid "All statuses"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:156
+#: src/Admin/RegistrationsPage.php:209
+msgid "Confirmed"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:157
+msgid "Waitlisted"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:158
+msgid "Cancelled"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:160
+msgid "Search"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:186
+msgid "No events yet."
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:187
+msgid "Create your first event"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:206
+#: src/PostType/EventPostType.php:20
+#: src/Privacy/PersonalData.php:65
+#: blocks/multivenue/edit.js:25
+#: blocks/registration/edit.js:32
+#: blocks/registration/edit.js:44
+msgid "Event"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:207
+#: src/Admin/RegistrationsTable.php:35
+#: src/Privacy/PersonalData.php:68
+msgid "Status"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:208
+msgid "Next session"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:210
+msgid "Waitlist"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:211
+msgid "Action"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:242
+msgid "(multi-venue)"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:259
+msgid "View"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:336
+msgid "Open"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:340
+msgid "Closed"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:357
+msgid "Email all confirmed attendees"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:360
+msgid "Subject"
+msgstr ""
+
+#: src/Admin/RegistrationsPage.php:362
+msgid "Send"
+msgstr ""
+
+#: src/Admin/RegistrationsTable.php:30
+#: src/Privacy/PersonalData.php:66
+msgid "Name"
+msgstr ""
+
+#: src/Admin/RegistrationsTable.php:32
+#: templates/admin/event-details.php:106
+#: templates/admin/event-details.php:134
+msgid "Location"
+msgstr ""
+
+#: src/Admin/RegistrationsTable.php:36
+msgid "Newsletter"
+msgstr ""
+
+#: src/Admin/RegistrationsTable.php:37
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/RegistrationsTable.php:96
+msgid "Resend"
+msgstr ""
+
+#: src/Admin/RegistrationsTable.php:98
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:26
+#: src/Admin/SettingsPage.php:27
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:57
+msgid "DP Events Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:59
+msgid "DP Email Newsletter: active ✓"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:60
+msgid "DP Email Newsletter: not active — using WordPress default mail."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:64
+msgid "Default reminder (hours before)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:66
+msgid "Sender name and address for transactional emails are managed by DP Email Newsletter."
+msgstr ""
+
+#: src/Email/InviteService.php:25
+msgid "You are registered: "
+msgstr ""
+
+#: src/Email/InviteService.php:30
+msgid "A spot opened up: "
+msgstr ""
+
+#: src/Email/InviteService.php:44
+msgid "You are on the waitlist: "
+msgstr ""
+
+#: src/Email/InviteService.php:51
+msgid "Reminder: "
+msgstr ""
+
+#: src/PostType/EventPostType.php:19
+#: src/PostType/EventPostType.php:23
+msgid "Events"
+msgstr ""
+
+#: src/PostType/EventPostType.php:21
+msgid "Add New Event"
+msgstr ""
+
+#: src/PostType/EventPostType.php:22
+msgid "Edit Event"
+msgstr ""
+
+#: src/Privacy/PersonalData.php:62
+msgid "Event registrations"
+msgstr ""
+
+#: src/Rest/RegisterController.php:79
+msgid "Spam check failed — please try again."
+msgstr ""
+
+#: src/Rest/RegisterController.php:123
+#: src/Rest/RegisterController.php:205
+msgid "Sorry, this location is full."
+msgstr ""
+
+#: src/Rest/RegisterController.php:155
+msgid "This registration could not be found or was already cancelled."
+msgstr ""
+
+#: src/Rest/RegisterController.php:172
+msgid "Your registration has been cancelled."
+msgstr ""
+
+#: src/Rest/RegisterController.php:203
+msgid "You are registered! Check your email for confirmation and a calendar invite."
+msgstr ""
+
+#: src/Rest/RegisterController.php:204
+msgid "This event is full — you have been added to the waitlist and will be emailed if a spot opens up."
+msgstr ""
+
+#: src/Rest/RegisterController.php:206
+msgid "You are already registered for this event."
+msgstr ""
+
+#: src/Support/Dependencies.php:25
+msgid "DP Events: the \"DP Email Newsletter\" plugin is not active. Registrations are still recorded, but confirmation emails fall back to default WordPress mail and newsletter opt-in is disabled."
+msgstr ""
+
+#: src/Support/Dependencies.php:35
+msgid "DP Events: your \"DP Email Newsletter\" version is too old for location tagging — please update it to 2.8.6 or later. Newsletter opt-in still works, but registrants are not tagged by location."
+msgstr ""
+
+#: templates/admin/event-details.php:14
+msgid "Description"
+msgstr ""
+
+#: templates/admin/event-details.php:33
+msgid "This is a multi-venue parent (a container for location events)"
+msgstr ""
+
+#: templates/admin/event-details.php:38
+msgid "Spam protection"
+msgstr ""
+
+#: templates/admin/event-details.php:42
+msgid "Require Cloudflare Turnstile on this event’s registration form"
+msgstr ""
+
+#: templates/admin/event-details.php:45
+msgid "Cloudflare Turnstile keys are not configured — set the Site Key and Secret Key under DP Email Newsletter → Settings for this to take effect."
+msgstr ""
+
+#: templates/admin/event-details.php:47
+msgid "Applies to every location under this multi-venue event (locations inherit this setting)."
+msgstr ""
+
+#: templates/admin/event-details.php:56
+msgid "Locations"
+msgstr ""
+
+#: templates/admin/event-details.php:61
+msgid "unlimited"
+msgstr ""
+
+#: templates/admin/event-details.php:68
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/event-details.php:73
+msgid "Location name"
+msgstr ""
+
+#: templates/admin/event-details.php:74
+msgid "Add location"
+msgstr ""
+
+#: templates/admin/event-details.php:80
+#: templates/emails/confirmation.php:14
+msgid "Sessions"
+msgstr ""
+
+#: templates/admin/event-details.php:89
+#, php-format
+msgid "Inheriting %d session(s) from the parent event — add a session here to override."
+msgstr ""
+
+#: templates/admin/event-details.php:111
+msgid "Add session"
+msgstr ""
+
+#: templates/admin/event-details.php:116
+msgid "Registration"
+msgstr ""
+
+#: templates/admin/event-details.php:120
+msgid "Registration open"
+msgstr ""
+
+#: templates/admin/event-details.php:123
+msgid "Capacity (0 = unlimited)"
+msgstr ""
+
+#: templates/admin/event-details.php:127
+msgid "Reminder hours before first session (0 = off)"
+msgstr ""
+
+#: templates/admin/event-details.php:136
+msgid "Type"
+msgstr ""
+
+#: templates/admin/event-details.php:138
+msgid "Physical venue"
+msgstr ""
+
+#: templates/admin/event-details.php:139
+msgid "Online"
+msgstr ""
+
+#: templates/admin/event-details.php:144
+msgid "Venue / address line"
+msgstr ""
+
+#: templates/admin/event-details.php:148
+msgid "Join URL"
+msgstr ""
+
+#: templates/admin/event-details.php:152
+msgid "Additional details"
+msgstr ""
+
+#: templates/admin/event-details.php:156
+msgid "Newsletter tag"
+msgstr ""
+
+#: templates/admin/event-details.php:160
+msgid "Timezone"
+msgstr ""
+
+#: templates/admin/event-details.php:162
+msgid "Site default"
+msgstr ""
+
+#: templates/admin/event-details.php:172
+msgid "Allow waitlist when full"
+msgstr ""
+
+#: templates/admin/event-details.php:179
+msgid "Custom questions"
+msgstr ""
+
+#: templates/admin/event-details.php:185
+msgid "Question label"
+msgstr ""
+
+#: templates/admin/event-details.php:193
+msgid "Options (comma separated)"
+msgstr ""
+
+#: templates/admin/event-details.php:196
+msgid "Required"
+msgstr ""
+
+#: templates/admin/event-details.php:200
+msgid "Add question"
+msgstr ""
+
+#: templates/admin/event-details.php:207
+msgid "Confirmation and reminder emails are sent through DP Email Newsletter, which controls the sender name/address and delivery. Configure those under the DP Email Newsletter settings."
+msgstr ""
+
+#: templates/emails/confirmation.php:13
+#, php-format
+msgid "Hi %s, your registration is confirmed."
+msgstr ""
+
+#: templates/emails/confirmation.php:28
+msgid "Your location"
+msgstr ""
+
+#: templates/emails/confirmation.php:30
+msgid "Venue:"
+msgstr ""
+
+#: templates/emails/confirmation.php:33
+msgid "Join online:"
+msgstr ""
+
+#: templates/emails/confirmation.php:40
+msgid "A calendar file (.ics) is attached."
+msgstr ""
+
+#: templates/emails/confirmation.php:41
+#: templates/emails/reminder.php:20
+msgid "Cancel my registration"
+msgstr ""
+
+#: templates/emails/reminder.php:10
+#, php-format
+msgid "Hi %s, this is a reminder for your upcoming event."
+msgstr ""
+
+#: templates/emails/waitlist.php:7
+#, php-format
+msgid "Hi %s, this event is currently full so you are on the waitlist. We will email you if a spot opens up."
+msgstr ""
+
+#: blocks/multivenue/edit.js:18
+msgid "Select a multi-venue event…"
+msgstr ""
+
+#: blocks/multivenue/edit.js:30
+msgid "Multi-venue event"
+msgstr ""
+
+#: blocks/multivenue/edit.js:37
+msgid "Display"
+msgstr ""
+
+#: blocks/multivenue/edit.js:38
+#: blocks/registration/edit.js:63
+msgid "Show title"
+msgstr ""
+
+#: blocks/multivenue/edit.js:40
+#: blocks/registration/edit.js:73
+msgid "Show description"
+msgstr ""
+
+#: blocks/multivenue/edit.js:42
+msgid "Show image"
+msgstr ""
+
+#: blocks/multivenue/edit.js:44
+msgid "Show spots left"
+msgstr ""
+
+#: blocks/multivenue/edit.js:46
+msgid "Show location detail (address / Virtual)"
+msgstr ""
+
+#: blocks/multivenue/edit.js:49
+#: blocks/registration/edit.js:90
+msgid "Button style"
+msgstr ""
+
+#: blocks/multivenue/edit.js:52
+#: blocks/registration/edit.js:94
+msgid "Primary (filled)"
+msgstr ""
+
+#: blocks/multivenue/edit.js:53
+#: blocks/registration/edit.js:98
+msgid "Secondary (outline)"
+msgstr ""
+
+#: blocks/multivenue/edit.js:61
+msgid "Select a multi-venue event in the sidebar."
+msgstr ""
+
+#: blocks/registration/edit.js:25
+msgid "(no title)"
+msgstr ""
+
+#: blocks/registration/edit.js:36
+msgid "No events yet — create one first."
+msgstr ""
+
+#: blocks/registration/edit.js:48
+msgid "— Select an event —"
+msgstr ""
+
+#: blocks/registration/edit.js:61
+msgid "Event details"
+msgstr ""
+
+#: blocks/registration/edit.js:68
+msgid "Show sessions"
+msgstr ""
+
+#: blocks/registration/edit.js:80
+msgid "Show featured image"
+msgstr ""
+
+#: blocks/registration/edit.js:85
+msgid "Show spots remaining"
+msgstr ""
+
+#: blocks/registration/edit.js:115
+msgid "Event Registration form — select an event in the sidebar"
+msgstr ""
+
+#: blocks/multivenue/block.json
+msgctxt "block title"
+msgid "Multi-Venue Event Registration"
+msgstr ""
+
+#: blocks/multivenue/block.json
+msgctxt "block description"
+msgid "Registration for a synced multi-venue event: pick a location and register."
+msgstr ""
+
+#: blocks/registration/block.json
+msgctxt "block title"
+msgid "Event Registration"
+msgstr ""
+
+#: blocks/registration/block.json
+msgctxt "block description"
+msgid "A registration form for a DP Event."
+msgstr ""
